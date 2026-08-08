@@ -190,6 +190,7 @@
 </style>
 </head>
 <body>
+  <audio id="bgm" src="/sounds/Jahaan.mp3" loop preload="auto"></audio>
 
 <div class="intro" id="intro">
   <div class="intro-num" id="introNum">0</div>
@@ -219,7 +220,7 @@
 </script>
 <script>
   // ---- EDIT THIS: real birth date/time ----
-  const BIRTH_DATE = new Date(2001, 7, 2, 14, 30, 0);
+  const BIRTH_DATE = new Date(2004, 7, 9, 0, 15, 0);
 
   function computeParts(){
     const now = new Date();
@@ -276,8 +277,8 @@
       const { balloons, textBalloons } = window.__balloonsJS;
       balloons();
       textBalloons([
-        { text: "Happy Birthday", fontSize: 120, color: "#ffffff" },
-        { text: "🎉🎂🎈", fontSize: 120, color: "#ffffff" },
+        { text: "Happy Birthday Pookie", fontSize: 70, color: "#ffffff" },
+        { text: "🎉🐼🎂", fontSize: 80, color: "#ffffff" },
       ]);
     }
   }
@@ -646,6 +647,29 @@
     const p = computeParts();
     document.getElementById('liveReadout').textContent = readout(p);
   }, 1000);
+</script>
+<script>
+  // ---------------- background music autoplay ----------------
+  const bgm = document.getElementById('bgm');
+  bgm.volume = 0.6;
+
+  function tryPlayBGM(){
+    const playPromise = bgm.play();
+    if(playPromise !== undefined){
+      playPromise.catch(() => {
+        // Autoplay blocked — start on first user interaction instead
+        const startOnInteract = () => {
+          bgm.play();
+          document.removeEventListener('click', startOnInteract);
+          document.removeEventListener('keydown', startOnInteract);
+        };
+        document.addEventListener('click', startOnInteract, { once: true });
+        document.addEventListener('keydown', startOnInteract, { once: true });
+      });
+    }
+  }
+
+  tryPlayBGM();
 </script>
 
 </body>

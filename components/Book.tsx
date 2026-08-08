@@ -97,12 +97,12 @@ export default function Book() {
         ></Image>
 
         <Image
-          src="/elements/mouse.png"
+          src="/elements/dudu4.png"
           alt="Front Cover"
           fill
           priority
           draggable={false}
-          className="object-contain   z-50 translate-x-20 translate-y-46 scale-55   "
+          className="object-contain   z-50 translate-x-14 translate-y-46 scale-43   "
         ></Image>
 
         <Image
@@ -115,7 +115,7 @@ export default function Book() {
         ></Image>
 
         <Image
-          src="/ref/girl.jpg"
+          src="/ref/girl7.jpg"
           alt="Front Cover"
           fill
           priority
@@ -223,12 +223,12 @@ export default function Book() {
         ></Image>
 
         <Image
-          src="/elements/kit.png"
+          src="/elements/bubu.png"
           alt="Front Cover"
           fill
           priority
           draggable={false}
-          className="object-contain shadow-black rotate-0 -translate-x-13 -translate-y-16  scale-60   "
+          className="object-contain shadow-black rotate-0 -translate-x-17 -translate-y-14  scale-40   "
         ></Image>
       </div>
 
@@ -252,12 +252,12 @@ export default function Book() {
 
         {/* Lyrics */}
         <Image
-          src="/elements/billa6.png"
+          src="/elements/dudu3.png"
           alt="Lyrics"
           fill
           priority
           draggable={false}
-          className="object-contain scale-55 rotate-1 -translate-x-30 -translate-y-10"
+          className="object-contain scale-48 rotate-0 -translate-x-32 -translate-y-12"
         />
 
         {/* Wine */}
@@ -363,12 +363,12 @@ export default function Book() {
         />
 
         <Image
-          src="/elements/billa.png"
+          src="/elements/dudu.png"
           alt="Disk"
           fill
           priority
           draggable={false}
-          className="object-contain scale-38  rotate-0 z-50 -translate-x-14 -translate-y-28 "
+          className="object-contain scale-38  rotate-0 z-50 -translate-x-20 -translate-y-28 "
         />
 
         <Image
@@ -459,12 +459,12 @@ export default function Book() {
         />
 
         <Image
-          src="/elements/billa5.png"
+          src="/elements/bubu2.png"
           alt="Disk"
           fill
           priority
           draggable={false}
-          className="object-contain scale-68  rotate-0 z-50 translate-x-19 translate-y-33 "
+          className="object-contain scale-40  rotate-0 z-50 translate-x-22 translate-y-44 "
         />
 
         <Image
@@ -574,12 +574,12 @@ export default function Book() {
         />
 
         <Image
-          src="/elements/billa4.png"
+          src="/elements/dudu2.png"
           alt="Disk"
           fill
           priority
           draggable={false}
-          className="object-contain scale-58  rotate-0 z-50 -translate-x-17 translate-y-40 "
+          className="object-contain scale-35  rotate-0 z-50 -translate-x-25 translate-y-45 "
         />
       </div>
 

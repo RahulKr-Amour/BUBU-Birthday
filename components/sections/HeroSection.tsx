@@ -41,7 +41,7 @@ export const HeroSection = () => {
 
       {/* Top row: quiet date stamp, nothing else competing for attention */}
       <div className="hero-mono flex items-center justify-between px-8 pt-8 text-[11px] uppercase tracking-[0.25em] text-[#8A8A80] sm:px-14">
-        <span>Aug 02</span>
+        <span>Aug 09</span>
         {/* <span>One more lap</span> */}
       </div>
 
@@ -52,11 +52,11 @@ export const HeroSection = () => {
           <br />
           <span className="font-bold">Birthday</span>
           <br/>
-          <span className="font-bold text-amber-500">Sweety</span>
+          <span className="font-bold text-amber-500">Meri Pookie</span>
         </h1>
         <div className="mt-6 h-px w-16 bg-[#9C7A3F]" />
         <p className="hero-body mt-6 max-w-sm text-base leading-relaxed text-[#4A4A42]">
-         May this year bring you closer to everything you're chasing.
+         Happy Birthday Mere Bacche, may this brings you all the happiness, health and everything you deserve. Keep Smiling Always.
         </p>
       </div>
 
@@ -100,7 +100,7 @@ export const HeroSection = () => {
       <div className="mt-auto flex items-center justify-between px-8 pb-8 sm:px-14">
         <div className="h-px flex-1 bg-[#14140F]/10" />
         <span className="hero-mono px-4 text-[10px] uppercase tracking-[0.25em] text-[#8A8A80]">
-          Made for you
+          Special Meri Bubu Ke Liye
         </span>
       </div>
     </section>

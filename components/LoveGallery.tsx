@@ -11,6 +11,8 @@ const handwriting = Caveat({
 
 
 const images = [
+  "girl.jpg",
+  "girl2.jpg",
   "girl3.jpg",
   "girl4.jpg",
   "girl5.jpg",
@@ -20,38 +22,44 @@ const images = [
   "girl9.jpg",
   "girl10.jpg",
   "girl11.jpg",
+  "heart.jpg"
 ];
 
 
 const captions = [
-  "Cutie 🥹",
-  "Baddie 😎",
-  "Pretty ✨",
-  "My Love 🤍",
-  "Sunshine ☀️",
-  "Angel 🪽",
-  "Beautiful 🌸",
-  "Dream Girl 💫",
-  "Queen 👑",
+  "Cutie 🥰",
+  "Rasmalai 😎",
+  "Patootie ✨",
+  "Buggu 🤍",
+  "Dukariya ☀️",
+  "Baccha 🪽",
+  "Gulab Jamun 🌸",
+  "Golu 💫",
+  "Gudiyarani 👑",
   "Sweetheart 🍓",
-  "Gorgeous 💕",
-  "Little Star ⭐",
+  "Gabudi 💕",
+  "Dhokli ⭐",
 ];
 
 
 const positions = [
-  "top-[8%] left-[8%] rotate-[-8deg]",
-  "top-[15%] left-[35%] rotate-[6deg]",
-  "top-[10%] right-[10%] rotate-[-5deg]",
-  "top-[45%] left-[12%] rotate-[7deg]",
-  "top-[50%] left-[40%] rotate-[-6deg]",
-  "top-[40%] right-[12%] rotate-[10deg]",
-  "bottom-[10%] left-[18%] rotate-[-10deg]",
-  "bottom-[12%] left-[45%] rotate-[5deg]",
-  "bottom-[8%] right-[15%] rotate-[-7deg]",
-  "top-[65%] right-[35%] rotate-[8deg]",
-  "top-[25%] left-[60%] rotate-[-9deg]",
-  "bottom-[30%] left-[65%] rotate-[4deg]",
+  // Column 1 (left)
+  "top-[4%] left-[6%] rotate-[-6deg]",
+  "top-[28%] left-[6%] rotate-[5deg]",
+  "top-[52%] left-[6%] rotate-[-4deg]",
+  "top-[76%] left-[6%] rotate-[6deg]",
+
+  // Column 2 (center) — true center, regardless of card width
+  "top-[4%] left-1/2 -translate-x-1/2 rotate-[5deg]",
+  "top-[28%] left-1/2 -translate-x-1/2 rotate-[-6deg]",
+  "top-[52%] left-1/2 -translate-x-1/2 rotate-[4deg]",
+  "top-[76%] left-1/2 -translate-x-1/2 rotate-[-5deg]",
+
+  // Column 3 (right)
+  "top-[4%] right-[6%] rotate-[-5deg]",
+  "top-[28%] right-[6%] rotate-[6deg]",
+  "top-[52%] right-[6%] rotate-[-6deg]",
+  "top-[76%] right-[6%] rotate-[5deg]",
 ];
 
 
